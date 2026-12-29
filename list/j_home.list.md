@@ -1,4 +1,4 @@
-# List for **joevess/IPTV home**
+# List for **joevess/IPTV home**(Rollback)
 
 > M3U: [j_home.m3u](/j_home.m3u), TXT: [j_home.txt](/txt/j_home.txt)
 
@@ -6,4 +6,4 @@
 | --- | ------------ | ---- | ------ |
 
 
-Updated at **Tue Dec 29 2026 00:27:30 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 29 2026 09:08:57 GMT+0000 (Coordinated Universal Time)**
